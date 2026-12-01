@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T15:15:04.573Z",
+  "generatedAt": "2026-12-01T06:44:19.737Z",
   "source": "Forex Factory / Fair Economy",
   "events": [
     {
@@ -33,7 +33,7 @@
       "Event": "ISM Manufacturing PMI",
       "Category": "Economic Calendar",
       "Actual": "",
-      "Forecast": "55.2",
+      "Forecast": "55.0",
       "Previous": "55.5",
       "Importance": 2,
       "Source": "Forex Factory / Fair Economy"
@@ -45,7 +45,7 @@
       "Event": "JOLTS Job Openings",
       "Category": "Economic Calendar",
       "Actual": "",
-      "Forecast": "7.49M",
+      "Forecast": "7.44M",
       "Previous": "7.52M",
       "Importance": 2,
       "Source": "Forex Factory / Fair Economy"
@@ -69,7 +69,7 @@
       "Event": "ISM Manufacturing Prices",
       "Category": "Economic Calendar",
       "Actual": "",
-      "Forecast": "71.1",
+      "Forecast": "71.4",
       "Previous": "75.2",
       "Importance": 1,
       "Source": "Forex Factory / Fair Economy"
@@ -105,7 +105,7 @@
       "Event": "Unemployment Claims",
       "Category": "Economic Calendar",
       "Actual": "",
-      "Forecast": "188K",
+      "Forecast": "190K",
       "Previous": "189K",
       "Importance": 1,
       "Source": "Forex Factory / Fair Economy"
@@ -117,7 +117,7 @@
       "Event": "Final Services PMI",
       "Category": "Economic Calendar",
       "Actual": "",
-      "Forecast": "54.7",
+      "Forecast": "54.8",
       "Previous": "54.7",
       "Importance": 1,
       "Source": "Forex Factory / Fair Economy"
@@ -141,7 +141,7 @@
       "Event": "Non-Farm Employment Change",
       "Category": "Economic Calendar",
       "Actual": "",
-      "Forecast": "92K",
+      "Forecast": "94K",
       "Previous": "165K",
       "Importance": 3,
       "Source": "Forex Factory / Fair Economy"
