@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-01T06:44:19.737Z",
+  "generatedAt": "2026-12-02T05:41:54.789Z",
   "source": "Forex Factory / Fair Economy",
   "events": [
     {
@@ -75,8 +75,8 @@
       "Source": "Forex Factory / Fair Economy"
     },
     {
-      "CalendarId": "USD-2026-12-01T10:10:00-05:00-RCM/TIPP Economic Optimism",
-      "Date": "2026-12-01T10:10:00-05:00",
+      "CalendarId": "USD-2026-12-01T10:02:00-05:00-RCM/TIPP Economic Optimism",
+      "Date": "2026-12-01T10:02:00-05:00",
       "Country": "USD",
       "Event": "RCM/TIPP Economic Optimism",
       "Category": "Economic Calendar",
@@ -105,7 +105,7 @@
       "Event": "Unemployment Claims",
       "Category": "Economic Calendar",
       "Actual": "",
-      "Forecast": "190K",
+      "Forecast": "192K",
       "Previous": "189K",
       "Importance": 1,
       "Source": "Forex Factory / Fair Economy"
@@ -117,7 +117,7 @@
       "Event": "Final Services PMI",
       "Category": "Economic Calendar",
       "Actual": "",
-      "Forecast": "54.8",
+      "Forecast": "54.7",
       "Previous": "54.7",
       "Importance": 1,
       "Source": "Forex Factory / Fair Economy"
@@ -141,7 +141,7 @@
       "Event": "Non-Farm Employment Change",
       "Category": "Economic Calendar",
       "Actual": "",
-      "Forecast": "94K",
+      "Forecast": "92K",
       "Previous": "165K",
       "Importance": 3,
       "Source": "Forex Factory / Fair Economy"
