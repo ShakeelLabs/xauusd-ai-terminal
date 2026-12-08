@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T15:05:22.903Z",
+  "generatedAt": "2026-12-08T04:58:36.188Z",
   "source": "Forex Factory / Fair Economy",
   "events": [
     {
@@ -129,7 +129,7 @@
       "Event": "Unemployment Claims",
       "Category": "Economic Calendar",
       "Actual": "",
-      "Forecast": "193K",
+      "Forecast": "192K",
       "Previous": "181K",
       "Importance": 1,
       "Source": "Forex Factory / Fair Economy"
@@ -141,7 +141,7 @@
       "Event": "Federal Budget Balance",
       "Category": "Economic Calendar",
       "Actual": "",
-      "Forecast": "",
+      "Forecast": "-264.7B",
       "Previous": "-404.1B",
       "Importance": 1,
       "Source": "Forex Factory / Fair Economy"
