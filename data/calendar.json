@@ -1,7 +1,19 @@
 {
-  "generatedAt": "2026-12-08T04:58:36.188Z",
+  "generatedAt": "2026-12-08T18:08:19.150Z",
   "source": "Forex Factory / Fair Economy",
   "events": [
+    {
+      "CalendarId": "USD-2026-12-08T08:14:00-05:00-ADP Weekly Employment Change",
+      "Date": "2026-12-08T08:14:00-05:00",
+      "Country": "USD",
+      "Event": "ADP Weekly Employment Change",
+      "Category": "Economic Calendar",
+      "Actual": "",
+      "Forecast": "",
+      "Previous": "21.0K",
+      "Importance": 1,
+      "Source": "Forex Factory / Fair Economy"
+    },
     {
       "CalendarId": "USD-2026-12-08T08:15:00-05:00-ADP Weekly Employment Change",
       "Date": "2026-12-08T08:15:00-05:00",
@@ -10,20 +22,20 @@
       "Category": "Economic Calendar",
       "Actual": "",
       "Forecast": "",
-      "Previous": "",
+      "Previous": "16.5K",
       "Importance": 1,
       "Source": "Forex Factory / Fair Economy"
     },
     {
-      "CalendarId": "USD-2026-12-08T08:16:00-05:00-ADP Weekly Employment Change",
-      "Date": "2026-12-08T08:16:00-05:00",
+      "CalendarId": "USD-2026-12-08T09:30:00-05:00-Treasury Sec Bessent Speaks",
+      "Date": "2026-12-08T09:30:00-05:00",
       "Country": "USD",
-      "Event": "ADP Weekly Employment Change",
+      "Event": "Treasury Sec Bessent Speaks",
       "Category": "Economic Calendar",
       "Actual": "",
       "Forecast": "",
-      "Previous": "21.0K",
-      "Importance": 1,
+      "Previous": "",
+      "Importance": 2,
       "Source": "Forex Factory / Fair Economy"
     },
     {
