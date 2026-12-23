@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T11:23:16.900Z",
+  "generatedAt": "2026-12-23T18:56:55.600Z",
   "source": "Forex Factory / Fair Economy",
   "events": [
     {
@@ -99,8 +99,8 @@
       "Source": "Forex Factory / Fair Economy"
     },
     {
-      "CalendarId": "USD-2026-12-24T08:30:00-05:00-Unemployment Claims",
-      "Date": "2026-12-24T08:30:00-05:00",
+      "CalendarId": "USD-2026-12-23T08:30:00-05:00-Unemployment Claims",
+      "Date": "2026-12-23T08:30:00-05:00",
       "Country": "USD",
       "Event": "Unemployment Claims",
       "Category": "Economic Calendar",
