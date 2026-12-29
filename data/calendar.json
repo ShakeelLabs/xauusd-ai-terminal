@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T18:55:25.043Z",
+  "generatedAt": "2026-12-29T02:54:41.044Z",
   "source": "Forex Factory / Fair Economy",
   "events": [
     {
@@ -9,7 +9,7 @@
       "Event": "Chicago PMI",
       "Category": "Economic Calendar",
       "Actual": "",
-      "Forecast": "56.1",
+      "Forecast": "56.2",
       "Previous": "57.4",
       "Importance": 1,
       "Source": "Forex Factory / Fair Economy"
@@ -33,7 +33,7 @@
       "Event": "Unemployment Claims",
       "Category": "Economic Calendar",
       "Actual": "",
-      "Forecast": "189K",
+      "Forecast": "188K",
       "Previous": "181K",
       "Importance": 1,
       "Source": "Forex Factory / Fair Economy"
